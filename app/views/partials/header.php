@@ -22,8 +22,18 @@
                         <ul class="nav">
                             <li class="scroll-to-section"><a href="#top" class="active">Home</a></li>
                             <?php foreach ($categories as $categorie): ?>
+                                <?php
+                                $ancres = [
+                                    "Men's" => 'men',
+                                    "Women's" => 'women',
+                                    "Kid's" => 'kids',
+                                ];
+
+                                $ancre = $ancres[$categorie['nom']] ?? '';
+                                ?>
+
                                 <li class="scroll-to-section">
-                                    <a href="/categorie/<?= (int) $categorie['id'] ?>">
+                                    <a href="#<?= htmlspecialchars($ancre, ENT_QUOTES, 'UTF-8') ?>">
                                         <?= htmlspecialchars($categorie['nom'], ENT_QUOTES, 'UTF-8') ?>
                                     </a>
                                 </li>
