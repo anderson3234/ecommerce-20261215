@@ -21,10 +21,8 @@
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 121 | RANDRIANOELINARIVO |Anderson Fanaja | ETU005021 | andersonrandrianoelinarivo@gmail.com| anderson3234 |
-| 150 |SAM TSIERENA |Zarlin | ETU004973|stsierena@gmail.com |Zarlin
- et stsierena@gmail.com
-|
+| 121 | RANDRIANOELINARIVO |Anderson Fanaja | ETU005021 | andersonrandrianoelinarivo@gmail.com| anderson3234 et andersonfanaja@gmail.com|
+| 150 |SAM TSIERENA |Zarlin | ETU004973|stsierena@gmail.com | Zarlin et stsierena@gmail.com |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -37,7 +35,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Zarlin | Anderson | fait | Premier envoie de notre projet|
-| 1 | Table `categorie`, menu issu de la base | | | | |
+| 1 | Table `categorie`, menu issu de la base | Anderson | | terminé | creation du table categorie |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
