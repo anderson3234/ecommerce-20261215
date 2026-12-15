@@ -21,8 +21,10 @@
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | RANDRIANOELINARIVO |Anderson Fanaja | ETU005021 | andersonrandrianoelinarivo@gmail.com| anderson3234 |
-| 2 | | | | | |
+| 121 | RANDRIANOELINARIVO |Anderson Fanaja | ETU005021 | andersonrandrianoelinarivo@gmail.com| anderson3234 |
+| 150 |SAM TSIERENA |Zarlin | ETU004973|stsierena@gmail.com |Zarlin
+ et stsierena@gmail.com
+|
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
