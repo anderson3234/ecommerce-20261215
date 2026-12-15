@@ -36,7 +36,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Zarlin | Anderson | En cours | Premier envoie de notre projet|
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Zarlin | Anderson | fait | Premier envoie de notre projet|
 | 1 | Table `categorie`, menu issu de la base | | | | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
